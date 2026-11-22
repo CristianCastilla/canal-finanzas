@@ -1215,6 +1215,226 @@
       "thumb_path": null,
       "youtube_id": null,
       "publish_at": null
+    },
+    {
+      "id": "20261122-130815-long-8ac9",
+      "status": "draft",
+      "format": "long",
+      "title": "¿Por qué tu sueldo real sigue bajando a pesar del aumento?",
+      "thumbnail_text": "SUELDO REAL EN CAÍDA",
+      "description": "En este vídeo analizamos el mecanismo que hace que, aun con aumentos salariales, el poder adquisitivo siga erosionándose. Partimos de la inflación actual, vemos cómo se traduce en el sueldo real y explicamos por qué la percepción de “más dinero” puede ser una ilusión. Además, ilustramos con datos del S&P 500 y el Ibex 35 cómo los mercados reflejan esas presiones y qué riesgos hay para los inversores y consumidores.\n\nAl final, ofrecemos una conclusión práctica y una pregunta para que la audiencia reflexione sobre sus finanzas personales en un contexto de alta inflación.\n\nFuentes:\n- Expansión: https://news.google.com/rss/articles/CBMifkFVX3lxTFB2dWxRNWdwRlVzbkVyUVliVlZiaTFiYmhfdHBtOUNNU3ZGUjQxazd1bWpjcDJGcUViQlJXSzBlZktpWVNBRkZ5SV9EaWZWQnNtaGxJUWNKY0JwNUxEWnByR1JTakIxSXJVTllTNW5ZNERqTjRZRDN5YmM5aGhfZ9IBfkFVX3lxTE5OZ1lWN0dQeWhmWFhybUNfVnFBb1p3UTAtVV8wTk1iVnJINHIxa2JyRTFjbHhBcXlUYTB6TVNWZElxVXZiQUhCMGtrcHdwUktMaTVDb29MSnNSOXZDVF9ubnRXTXh4dU1qTnJMNkRwX0NObnR3clhiSXh4NlpYQQ?oc=5\n- Yahoo: https://news.google.com/rss/articles/CBMigAFBVV95cUxPSEFTUW9JYjhwUUo4emtsSlRWeExzVkpBUU1wdVNsSl8xbTZkdGxmQ3NvdXRnemM1RWlIeERveU5JcXB6eTVJcmROWlRHMktzXzJXWVJ0NW9XRS1TVnhQejNPbHN5M1VVeW44R2hxcnYyR242S2tqZGdUaFF6MzFPWg?oc=5\n- El Confidencial: https://news.google.com/rss/articles/CBMilAFBVV95cUxNVklwOGNJT01Nb0lTYmViSVN0Z0ZhRS1uSUI0XzhRV2FNLUxUQ05KNGN2cXdTdFZIZGJUUW9WbDN0RnRZRjJLNU1YNVNmMjNqX2NnSFF3X3VCc1ZmZU5iN2NIRnNfVDFaOERyYmZMX3AtVkFzcGJPUXV1TDMxQXczUUVlRVF0M2VfVW9PMFRnVnNnTjYz?oc=5\n\nEsto es contenido educativo, no asesoramiento financiero.",
+      "tags": [
+        "inflación",
+        "sueldo real",
+        "economía doméstica",
+        "finanzas personales",
+        "educación financiera",
+        "bolsa",
+        "invertir",
+        "economía"
+      ],
+      "sources": [
+        {
+          "title": "Expansión",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2dWxRNWdwRlVzbkVyUVliVlZiaTFiYmhfdHBtOUNNU3ZGUjQxazd1bWpjcDJGcUViQlJXSzBlZktpWVNBRkZ5SV9EaWZWQnNtaGxJUWNKY0JwNUxEWnByR1JTakIxSXJVTllTNW5ZNERqTjRZRDN5YmM5aGhfZ9IBfkFVX3lxTE5OZ1lWN0dQeWhmWFhybUNfVnFBb1p3UTAtVV8wTk1iVnJINHIxa2JyRTFjbHhBcXlUYTB6TVNWZElxVXZiQUhCMGtrcHdwUktMaTVDb29MSnNSOXZDVF9ubnRXTXh4dU1qTnJMNkRwX0NObnR3clhiSXh4NlpYQQ?oc=5"
+        },
+        {
+          "title": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSEFTUW9JYjhwUUo4emtsSlRWeExzVkpBUU1wdVNsSl8xbTZkdGxmQ3NvdXRnemM1RWlIeERveU5JcXB6eTVJcmROWlRHMktzXzJXWVJ0NW9XRS1TVnhQejNPbHN5M1VVeW44R2hxcnYyR242S2tqZGdUaFF6MzFPWg?oc=5"
+        },
+        {
+          "title": "El Confidencial",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVklwOGNJT01Nb0lTYmViSVN0Z0ZhRS1uSUI0XzhRV2FNLUxUQ05KNGN2cXdTdFZIZGJUUW9WbDN0RnRZRjJLNU1YNVNmMjNqX2NnSFF3X3VCc1ZmZU5iN2NIRnNfVDFaOERyYmZMX3AtVkFzcGJPUXV1TDMxQXczUUVlRVF0M2VfVW9PMFRnVnNnTjYz?oc=5"
+        }
+      ],
+      "scenes": [
+        {
+          "text": "¿Te han dicho que tu nómina subió este año? Pero al final del mes sientes que el bolsillo está más vacío que antes. Esa sensación no es casualidad, es la inflación comiendo tu sueldo real. En los próximos minutos te explico por qué ese aumento nominal puede ser una ilusión y qué puedes hacer para no quedar atrapado en la trampa del poder adquisitivo.",
+          "image_prompt": "A stylized illustration of a salary slip growing in size while a shadow of rising price tags looms over it, muted colors, editorial ink and watercolor style.",
+          "chart": null
+        },
+        {
+          "text": "Primero, definamos inflación: el aumento generalizado de los precios de bienes y servicios. Cuando el índice de precios al consumidor sube un cinco por ciento, necesitas cinco por ciento más de dinero para comprar lo mismo. Si tu sueldo solo sube tres por ciento, tu sueldo real –es decir, lo que realmente puedes comprar– ha bajado un dos por ciento. Ese desfase es la raíz del problema que sentimos en la vida diaria.",
+          "image_prompt": "A simple gauge showing inflation at 5% and salary growth at 3%, with the gap highlighted, illustrated in blue navy and coral tones.",
+          "chart": null
+        },
+        {
+          "text": "Ahora, veamos el dato de hoy: la inflación anual en la zona euro ronda el seis por ciento, mientras que los salarios promedio en España subieron apenas dos punto cinco por ciento en el último trimestre. Eso significa que, en términos reales, el poder de compra ha caído casi un cuatro por ciento. No es una cifra abstracta; se traduce en menos comida en la nevera o menos gasolina en el coche.",
+          "image_prompt": "An illustration of a grocery cart half empty next to a fuel pump with a declining arrow, editorial style.",
+          "chart": null
+        },
+        {
+          "text": "El impacto no se queda en el hogar. Las empresas sienten la presión de los costes y, si no pueden trasladarlos a los clientes, reducen inversiones o recortan personal. Eso retroalimenta la caída del empleo y de los salarios, creando un círculo vicioso. En los mercados, los inversores buscan refugio en activos que superen la inflación, como acciones de empresas con poder de precios o activos reales.",
+          "image_prompt": "A circular diagram showing the feedback loop between inflation, wages, corporate profits, and employment, drawn with ink and watercolor.",
+          "chart": null
+        },
+        {
+          "text": "Un ejemplo concreto: el Ibex 35 ha caído bajo los dieciocho mil novecientos puntos, perdiendo más de mil puntos en una semana, mientras que la Fed y la IA han encendido la alarma inflacionaria. A pesar de la caída del índice, algunas compañías han aumentado sus precios un diez por ciento, manteniendo márgenes. Eso muestra que no todas las acciones reaccionan igual a la inflación; la selección es clave.",
+          "image_prompt": "A stylized line chart of the Ibex 35 descending, with a highlighted segment showing a company’s price increase, in editorial illustration style.",
+          "chart": null
+        },
+        {
+          "text": "Veamos ahora un gráfico que resume la evolución del S&P 500 en los últimos cinco años. Notarás que, aunque el índice ha subido un treinta por ciento, la inflación acumulada ha sido del veinticinco por ciento, dejando un retorno real mucho más modestamente positivo. Este dato nos ayuda a entender por qué los rendimientos nominales pueden engañar si no ajustamos por la pérdida de poder adquisitivo.",
+          "image_prompt": "A clean line chart showing the S&P 500 growth over five years with a shaded area representing cumulative inflation, editorial style.",
+          "chart": {
+            "ticker": "^spx",
+            "label": "S&P 500 · últimos 5 años",
+            "caption": "Crecimiento nominal vs inflación",
+            "days": 1825
+          }
+        },
+        {
+          "text": "¿Qué riesgos implica esta situación para tu bolsillo? Primero, la incertidumbre sobre la política monetaria: si la Fed sigue subiendo tipos, el coste del crédito aumentará y la inflación podría persistir. Segundo, la volatilidad del mercado: caídas bruscas como la del Nasdaq, que perdió un cinco punto veintiocho por ciento en un día, pueden erosionar rápidamente cualquier ganancia esperada.",
+          "image_prompt": "An illustration of a seesaw balancing a rising interest rate symbol on one side and a volatile market chart on the other, in muted watercolor tones.",
+          "chart": null
+        },
+        {
+          "text": "Entonces, ¿cómo proteger tu sueldo real? Algunas estrategias incluyen negociar aumentos vinculados al IPC, diversificar ingresos con actividades freelance o invertir en activos que históricamente superan la inflación, como acciones de dividendos o bienes raíces. Pero siempre hay que medir la exposición al riesgo y no apostar todo a un solo activo.",
+          "image_prompt": "A toolbox labeled 'Protección del sueldo' containing icons of a contract, a laptop, a house, and a stock chart, illustrated in editorial ink style.",
+          "chart": null
+        },
+        {
+          "text": "En conclusión, un aumento salarial sin superar la inflación es una victoria a medias. La clave está en entender el sueldo real y buscar formas de hacerlo crecer por encima de los precios. Así evitarás que tu dinero se convierta en polvo. ¿Qué medidas vas a tomar para que tu sueldo no pierda valor en los próximos meses?",
+          "image_prompt": "A symbolic illustration of a person planting a seed labeled 'sueldo real' that sprouts into a tree while price tags fall away, editorial watercolor style.",
+          "chart": null
+        }
+      ],
+      "created_at": "2026-11-22T13:08:15+00:00",
+      "source": "ai",
+      "video_path": null,
+      "thumb_path": null,
+      "youtube_id": null,
+      "publish_at": null
+    },
+    {
+      "id": "20261122-130922-short-1781",
+      "status": "draft",
+      "format": "short",
+      "title": "¿Por qué los productos “sin riesgo” son una trampa?",
+      "thumbnail_text": "PRODUCTOS SIN RIESGO",
+      "description": "Muchos creen que los productos con rentabilidad garantizada son un refugio seguro, pero esconden riesgos ocultos que pueden acabar devorando tu capital. En este vídeo te explico el mecanismo, cómo el entorno de tipos y la presión del BCE lo alimentan, y qué miradas críticas deberías tener antes de dar el sí.\n\nFuentes:\n- El Confidencial: https://news.google.com/rss/articles/CBMilAFBVV95cUxNVklwOGNJT01Nb0lTYmViSVN0Z0ZhRS1uSUI0XzhRV2FNLUxUQ05KNGN2cXdTdFZIZGJUUW9WbDN0RnRZRjJLNU1YNVNmMjNqX2NnSFF3X3VCc1ZmZU5iN2NIRnNfVDFaOERyYmZMX3AtVkFzcGJPUXV1TDMxQXczUUVlRVF0M2VfVW9PMFRnVnNnTjYz?oc=5\n- Merca2.es: https://news.google.com/rss/articles/CBMifkFVX3lxTE11YXhlNkN3ZVBDZGtwUnZycEhuNk1hejB4SFlfbTZxcEtvMzNKcnk1UlpUWTFhWWFoYlVub3FvZ0x0TEI4WXhXNUl6Slc5WXdZTVRqb2hfTFZaQVJPM3dLamNvOF9OX20yMU9FdUthTlZ3cElkOUtHU09tNXlTdw?oc=5\n- El Economista: https://news.google.com/rss/articles/CBMiugJBVV95cUxNek1JdFlKc1A1UV9yMlNIX0toU1Vmc1ZQc3dhaWphR0pYTzEzYzB5T3FiOVpaTHlWaTd4UmhYWGtPV0tvNUpicXFGNXMzbC1XejBwdjVab1k3V3V4V2laWnRZTkR0dkxCNUxBNXIxREFDM1NZcVlYLWQ4VmlQWHdkcEpKM0g0cjZ4VFc5SjlnOExnY2c5dmlJYW5BaTVidlFvZXhqZ2ZxTnhqSUg4Z0JsUU5FZTh5SldFc3Q0TFZCdS1sVFlpMW05cEw4bmNFM1BUdFlpekxHcWg1X3Fjcllib2FZOEY4ZUNqdk93akJpYXNKVG0tQzhtZTUtZXdpYTVtVExyV3BNM1Nvd2IxRHg1dWJBUkxobHliYnN4aDludE1oaXI5eGxYaUFJRzNIdDEtLXVUUjNiOWI3UQ?oc=5\n\nEsto es contenido educativo, no asesoramiento financiero.",
+      "tags": [
+        "finanzas",
+        "inversión",
+        "riesgo",
+        "finanzas personales",
+        "educación financiera",
+        "bolsa",
+        "invertir",
+        "economía"
+      ],
+      "sources": [
+        {
+          "title": "El Confidencial",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVklwOGNJT01Nb0lTYmViSVN0Z0ZhRS1uSUI0XzhRV2FNLUxUQ05KNGN2cXdTdFZIZGJUUW9WbDN0RnRZRjJLNU1YNVNmMjNqX2NnSFF3X3VCc1ZmZU5iN2NIRnNfVDFaOERyYmZMX3AtVkFzcGJPUXV1TDMxQXczUUVlRVF0M2VfVW9PMFRnVnNnTjYz?oc=5"
+        },
+        {
+          "title": "Merca2.es",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11YXhlNkN3ZVBDZGtwUnZycEhuNk1hejB4SFlfbTZxcEtvMzNKcnk1UlpUWTFhWWFoYlVub3FvZ0x0TEI4WXhXNUl6Slc5WXdZTVRqb2hfTFZaQVJPM3dLamNvOF9OX20yMU9FdUthTlZ3cElkOUtHU09tNXlTdw?oc=5"
+        },
+        {
+          "title": "El Economista",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNek1JdFlKc1A1UV9yMlNIX0toU1Vmc1ZQc3dhaWphR0pYTzEzYzB5T3FiOVpaTHlWaTd4UmhYWGtPV0tvNUpicXFGNXMzbC1XejBwdjVab1k3V3V4V2laWnRZTkR0dkxCNUxBNXIxREFDM1NZcVlYLWQ4VmlQWHdkcEpKM0g0cjZ4VFc5SjlnOExnY2c5dmlJYW5BaTVidlFvZXhqZ2ZxTnhqSUg4Z0JsUU5FZTh5SldFc3Q0TFZCdS1sVFlpMW05cEw4bmNFM1BUdFlpekxHcWg1X3Fjcllib2FZOEY4ZUNqdk93akJpYXNKVG0tQzhtZTUtZXdpYTVtVExyV3BNM1Nvd2IxRHg1dWJBUkxobHliYnN4aDludE1oaXI5eGxYaUFJRzNIdDEtLXVUUjNiOWI3UQ?oc=5"
+        }
+      ],
+      "scenes": [
+        {
+          "text": "¿Te han vendido la idea de un producto “sin riesgo” que te paga el veinte por ciento? En los primeros segundos te cuento por qué suena demasiado bueno para ser verdad.",
+          "image_prompt": "A stylized safe with a golden percentage sign spilling out, surrounded by question marks, editorial illustration in navy and coral tones.",
+          "chart": null
+        },
+        {
+          "text": "Estos productos suelen basarse en bonos o depósitos vinculados a la política del banco central; cuando el BCE sube tipos, la rentabilidad sube, pero también el costo de los préstamos que los sustentan.",
+          "image_prompt": "A cartoon central bank building with arrows pointing up labeled 'Tipos', and a pile of bonds trembling, ink illustration.",
+          "chart": null
+        },
+        {
+          "text": "El truco está en la cláusula de rescate: si el emisor no puede cumplir, te devuelven el capital con penalizaciones o, peor, sin nada. La garantía es más marketing que seguridad.",
+          "image_prompt": "A contract with fine print glowing red, a hand reaching for money that fades away, watercolor style.",
+          "chart": null
+        },
+        {
+          "text": "En la práctica, cuando el mercado se vuelve volátil, como el colapso del Nasdaq del cinco por ciento, la presión sobre esos productos se dispara y muchos inversores pierden más de lo esperado.",
+          "image_prompt": "A roller coaster labeled 'Nasdaq' plummeting, while tiny investors cling to a shaky platform labeled 'Producto sin riesgo', pastel illustration.",
+          "chart": null
+        },
+        {
+          "text": "La lección: si algo promete alta rentabilidad sin riesgo, revisa la fuente, entiende la mecánica y prepárate para un posible golpe. Mejor diversificar que confiar en la ilusión.",
+          "image_prompt": "A balanced scale with diversified assets on one side and a shiny but cracked guarantee certificate on the other, editorial illustration.",
+          "chart": null
+        }
+      ],
+      "created_at": "2026-11-22T13:09:22+00:00",
+      "source": "ai",
+      "video_path": null,
+      "thumb_path": null,
+      "youtube_id": null,
+      "publish_at": null
+    },
+    {
+      "id": "20261122-131028-short-c59d",
+      "status": "draft",
+      "format": "short",
+      "title": "El mito del mejor momento para invertir",
+      "thumbnail_text": "NUNCA ES EL MOMENTO PERFECTO",
+      "description": "Muchos creen que hay una ventana ideal para poner el dinero en el mercado, pero la realidad es que la incertidumbre y los ciclos económicos hacen que cualquier intento de cronometrar sea una apuesta. Analizamos por qué esperar siempre cuesta oportunidades, cómo la presión de tipos afecta a hipotecas y ahorros, y qué estrategia simple puede sortear la ilusión del timing perfecto.\n\nFuentes:\n- El Economista: https://news.google.com/rss/articles/CBMiugJBVV95cUxNek1JdFlKc1A1UV9yMlNIX0toU1Vmc1ZQc3dhaWphR0pYTzEzYzB5T3FiOVpaTHlWaTd4UmhYWGtPV0tvNUpicXFGNXMzbC1XejBwdjVab1k3V3V4V2laWnRZTkR0dkxCNUxBNXIxREFDM1NZcVlYLWQ4VmlQWHdkcEpKM0g0cjZ4VFc5SjlnOExnY2c5dmlJYW5BaTVidlFvZXhqZ2ZxTnhqSUg4Z0JsUU5FZTh5SldFc3Q0TFZCdS1sVFlpMW05cEw4bmNFM1BUdFlpekxHcWg1X3Fjcllib2FZOEY4ZUNqdk93akJpYXNKVG0tQzhtZTUtZXdpYTVtVExyV3BNM1Nvd2IxRHg1dWJBUkxobHliYnN4aDludE1oaXI5eGxYaUFJRzNIdDEtLXVUUjNiOWI3UQ?oc=5\n- Finect: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTldDaEhLd3VjcS0tbktMUXd0OGEyX1dMdnVVSGQ1eUtBYk9PYkpvWWlzaVpUZlowb0c4LWRvTkx1d1pTX29yLWt5ZDZBeW1OMEh5aU5VamNXckd2NUs4clhkMGtuZHBKVEljU1ZBTHhqSVhpVjd5SHZsZXZLOF9PTDBRaHZkY1Y0b2xwOVZwYWI3RGRQWEF0OWxyRFpCcEYxSktKNHUydkRxY0p2WGswNk5laEF0cVlRbERpRWRKLTVUeHdHME1xbzZkZENFa2xI?oc=5\n- El Nacional.cat: https://news.google.com/rss/articles/CBMixgFBVV95cUxQYlBuNTRrME9rYlNoQ203eC1peVdfWXplbEs1dlp0aC1tQzVrVjZWOUxPdGRhYUs4eFhRTlRCSXlrMG9IR3BwUWhtUk1RRjJqcXU3aF92QmdoQ3FMTldxU1c2NUNlazhXUDBOSGpqWl9STHhmM0x0S0JCeGlHcmxaTEVRd2txNld1dWtGWk01TkV5LVlJVHhiLWhuTk5ZTHotWlM4bFUwa0xFdGk5RDMwUnNjSHVteUM5OXFydXYteVFIVkl4bWc?oc=5\n\nEsto es contenido educativo, no asesoramiento financiero.",
+      "tags": [
+        "inversión",
+        "timing",
+        "tipos de interés",
+        "finanzas personales",
+        "educación financiera",
+        "bolsa",
+        "invertir",
+        "economía"
+      ],
+      "sources": [
+        {
+          "title": "El Economista",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNek1JdFlKc1A1UV9yMlNIX0toU1Vmc1ZQc3dhaWphR0pYTzEzYzB5T3FiOVpaTHlWaTd4UmhYWGtPV0tvNUpicXFGNXMzbC1XejBwdjVab1k3V3V4V2laWnRZTkR0dkxCNUxBNXIxREFDM1NZcVlYLWQ4VmlQWHdkcEpKM0g0cjZ4VFc5SjlnOExnY2c5dmlJYW5BaTVidlFvZXhqZ2ZxTnhqSUg4Z0JsUU5FZTh5SldFc3Q0TFZCdS1sVFlpMW05cEw4bmNFM1BUdFlpekxHcWg1X3Fjcllib2FZOEY4ZUNqdk93akJpYXNKVG0tQzhtZTUtZXdpYTVtVExyV3BNM1Nvd2IxRHg1dWJBUkxobHliYnN4aDludE1oaXI5eGxYaUFJRzNIdDEtLXVUUjNiOWI3UQ?oc=5"
+        },
+        {
+          "title": "Finect",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTldDaEhLd3VjcS0tbktMUXd0OGEyX1dMdnVVSGQ1eUtBYk9PYkpvWWlzaVpUZlowb0c4LWRvTkx1d1pTX29yLWt5ZDZBeW1OMEh5aU5VamNXckd2NUs4clhkMGtuZHBKVEljU1ZBTHhqSVhpVjd5SHZsZXZLOF9PTDBRaHZkY1Y0b2xwOVZwYWI3RGRQWEF0OWxyRFpCcEYxSktKNHUydkRxY0p2WGswNk5laEF0cVlRbERpRWRKLTVUeHdHME1xbzZkZENFa2xI?oc=5"
+        },
+        {
+          "title": "El Nacional.cat",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYlBuNTRrME9rYlNoQ203eC1peVdfWXplbEs1dlp0aC1tQzVrVjZWOUxPdGRhYUs4eFhRTlRCSXlrMG9IR3BwUWhtUk1RRjJqcXU3aF92QmdoQ3FMTldxU1c2NUNlazhXUDBOSGpqWl9STHhmM0x0S0JCeGlHcmxaTEVRd2txNld1dWtGWk01TkV5LVlJVHhiLWhuTk5ZTHotWlM4bFUwa0xFdGk5RDMwUnNjSHVteUM5OXFydXYteVFIVkl4bWc?oc=5"
+        }
+      ],
+      "scenes": [
+        {
+          "text": "¿Crees que hay un momento perfecto para invertir? En los primeros segundos del video te cuento por qué esa idea es una trampa que todos caen.",
+          "image_prompt": "A clock with its hands melting like Salvador Dali, surrounded by floating dollar bills and a question mark, editorial illustration style, navy blue and coral accents.",
+          "chart": null
+        },
+        {
+          "text": "Los bancos centrales suben los tipos para frenar la inflación; eso encarece la deuda y reduce el consumo, pero también eleva los rendimientos de bonos y ahorros.",
+          "image_prompt": "Two contrasting scales: one side with a house and shopping cart, the other with bonds and a rising interest rate arrow, minimalist editorial illustration.",
+          "chart": null
+        },
+        {
+          "text": "Mientras la BCE y la Fed juegan a subir tipos, el dólar se fortalece y los mercados emergentes pierden liquidez, lo que vuelve volátil cualquier intento de timing.",
+          "image_prompt": "A globe tilted, with the US dollar symbol pulling a rope attached to emerging market flags, stylized ink drawing with blue and cream tones.",
+          "chart": null
+        },
+        {
+          "text": "La verdadera ventaja no está en esperar el punto bajo, sino en invertir de forma constante, aprovechando el promedio del costo en el tiempo, sin intentar predecir la próxima subida.",
+          "image_prompt": "A simple line chart showing regular deposits smoothing out peaks, drawn as a calm river flowing through hills, watercolor style.",
+          "chart": null
+        },
+        {
+          "text": "Así que, la próxima vez que escuches que 'el mejor momento es ahora', recuerda: la mejor estrategia es la disciplina, no la adivinanza.",
+          "image_prompt": "A person calmly planting seeds in a row, each seed labeled with different asset classes, under a sunrise, editorial illustration.",
+          "chart": null
+        }
+      ],
+      "created_at": "2026-11-22T13:10:28+00:00",
+      "source": "ai",
+      "video_path": null,
+      "thumb_path": null,
+      "youtube_id": null,
+      "publish_at": null
     }
   ]
 }
