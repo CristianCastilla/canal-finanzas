@@ -1639,6 +1639,219 @@
       "thumb_path": null,
       "youtube_id": null,
       "publish_at": null
+    },
+    {
+      "id": "20261206-141440-long-2911",
+      "status": "draft",
+      "format": "long",
+      "title": "¿Qué deudas debes eliminar primero y cuál nunca deberías contraer?",
+      "thumbnail_text": "DEUDAS: PRIORIDAD Y PELIGROS",
+      "description": "En este vídeo desglosamos la lógica que separa las deudas buenas de las malas y te mostramos, con ejemplos claros, cómo priorizar el pago sin caer en trampas comunes. Además, analizamos el impacto de la IA en los mercados y cómo algunos fondos europeos están superando a Wall Street, ofreciendo una perspectiva práctica para tu bolsillo. Concluimos con una opinión fundamentada y una pregunta que te hará replantear tu estrategia financiera.\n\nFuentes:\n- El Economista: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qTEtzWmxXOTN5a3BQc1lLTFpuX3JWellrcGYtS1pxV1Q5ZzFwQ29TOVNLTUV4clItT0xTcWVldXEzcmQwaG1Pc3B3dTFaeU9TbjV6LWNB?oc=5\n- Estrategias de Inversión: https://news.google.com/rss/articles/CBMijAFBVV95cUxPcG5tTFlPcmlOY2JSYUJsOTFRTURILWpOb2VmMGZLNnBVa0VxMTJMQXcwVDh3cDY5eHFmN3hQcFVNbzRmM2hNV3hfdFB4ZEplUlczVG5WbnNydFNlbTdHUzVZRmdrYzV0aG5iSFVibExiVlVuUzZubnVXektTcDBJNHdFZ1BjeDBXR04zTNIBgwFBVV95cUxNVVdobFlUemZLXzdPR2Q1dGRfeGNfejJZQ0p0U0l3Zk1aTmdKLWUwdlBCUHRITXBtYzA3QWV5YUUzUkJaNE5KeXJmYjE2c1dhNHpCbFdPc3l0TFludGNVRlRBUnFObHA0Mm5iVUpfWnluTlhrQURXT1NJMFQ0UTZfdG82NA?oc=5\n\nEsto es contenido educativo, no asesoramiento financiero.",
+      "tags": [
+        "deudas",
+        "finanzas personales",
+        "educación financiera",
+        "bolsa",
+        "invertir",
+        "economía"
+      ],
+      "sources": [
+        {
+          "title": "El Economista",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qTEtzWmxXOTN5a3BQc1lLTFpuX3JWellrcGYtS1pxV1Q5ZzFwQ29TOVNLTUV4clItT0xTcWVldXEzcmQwaG1Pc3B3dTFaeU9TbjV6LWNB?oc=5"
+        },
+        {
+          "title": "Estrategias de Inversión",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcG5tTFlPcmlOY2JSYUJsOTFRTURILWpOb2VmMGZLNnBVa0VxMTJMQXcwVDh3cDY5eHFmN3hQcFVNbzRmM2hNV3hfdFB4ZEplUlczVG5WbnNydFNlbTdHUzVZRmdrYzV0aG5iSFVibExiVlVuUzZubnVXektTcDBJNHdFZ1BjeDBXR04zTNIBgwFBVV95cUxNVVdobFlUemZLXzdPR2Q1dGRfeGNfejJZQ0p0U0l3Zk1aTmdKLWUwdlBCUHRITXBtYzA3QWV5YUUzUkJaNE5KeXJmYjE2c1dhNHpCbFdPc3l0TFludGNVRlRBUnFObHA0Mm5iVUpfWnluTlhrQURXT1NJMFQ0UTZfdG82NA?oc=5"
+        }
+      ],
+      "scenes": [
+        {
+          "text": "Imagina que cada deuda es una gota de agua en una cubeta que ya está a punto de rebosar; si no la sacas a tiempo, el desbordamiento es inevitable. Hoy te enseñaré a identificar cuál gota quitar primero y cuál, de hecho, deberías dejar en la cubeta para que no te ahogue.",
+          "image_prompt": "A stylized illustration of a leaking bucket with water droplets labeled as different debts, some falling out, others staying, in blue navy and coral tones, editorial style.",
+          "chart": null
+        },
+        {
+          "text": "Primero, distinguimos entre deudas productivas y de consumo. Las productivas, como un préstamo para una vivienda que se revaloriza o un crédito para estudiar, generan ingresos futuros. En cambio, la deuda de consumo, como la tarjeta de crédito para comprar ropa, no aporta nada y solo acumula intereses.",
+          "image_prompt": "A split illustration showing a house on one side with a rising arrow and a credit card on the other side with a downward arrow, using ink and watercolor style.",
+          "chart": null
+        },
+        {
+          "text": "El criterio más sencillo es el costo del dinero: la tasa de interés. Si pagas un préstamo al tres por ciento y tu tarjeta de crédito te cobra veinticinco por ciento, la segunda es la gota que debes eliminar primero. Pero hay excepciones, como los préstamos con penalizaciones por pago anticipado.",
+          "image_prompt": "A visual of two overlapping circles, one labeled 3% loan, the other 25% credit card, with a red X on the higher rate, rendered in editorial illustration style.",
+          "chart": null
+        },
+        {
+          "text": "Ejemplo práctico: María tiene una hipoteca al tres por ciento con 150.000 euros pendientes y una deuda de tarjeta al veinticinco por ciento de 5.000 euros. Si paga sólo la hipoteca, ahorra 4.500 euros al año en intereses, pero sigue pagando 1.250 euros en intereses de la tarjeta, lo que reduce su capacidad de ahorro.",
+          "image_prompt": "A simple table illustration showing two rows of debt amounts and interest rates, with highlighted numbers, in a clean editorial style.",
+          "chart": null
+        },
+        {
+          "text": "Ahora, añadamos la variable del riesgo macro. Según el último informe, los fondos europeos que superan a Wall Street están invirtiendo en IA, creando una brecha de 120.000 millones de dólares en Wall Street para justificar su inversión. Esa presión puede elevar los tipos de interés y encarecer la deuda de consumo.",
+          "image_prompt": "A stylized chart showing a gap between European funds and Wall Street, with a dollar sign and AI icons, in blue navy and coral tones.",
+          "chart": null
+        },
+        {
+          "text": "Veamos el gráfico del S and P quinientos de los últimos cinco años. Observa cómo los periodos de subida del índice coinciden con la reducción de tasas de interés, mientras que los picos de inflación hacen que los rendimientos de bonos suban y los costes de los préstamos aumenten. Esta relación nos ayuda a anticipar cuándo es más costoso mantener deudas.",
+          "image_prompt": "A clean line chart of the S&P 500 over five years with highlighted periods of interest rate changes, editorial style.",
+          "chart": {
+            "ticker": "^spx",
+            "label": "S&P 500 · últimos 5 años",
+            "caption": "Relación entre tipos de interés y mercado accionario",
+            "days": 1825
+          }
+        },
+        {
+          "text": "Con esa información, la regla de oro es: paga primero la deuda con mayor tasa y menor penalización. Si tienes una hipoteca con opción a amortizar sin coste, adelanta pagos cuando los tipos suban; si la penalización es alta, espera a que bajen. Cada caso requiere calibrar costos y beneficios.",
+          "image_prompt": "An illustration of a balance scale with 'interest rate' on one side and 'penalty' on the other, in ink and watercolor style.",
+          "chart": null
+        },
+        {
+          "text": "Los riesgos no son solo financieros. Mantener deudas innecesarias puede afectar tu salud mental y limitar tu capacidad de inversión en oportunidades reales, como la IA o energías renovables. Además, en un entorno de inflación alta, el poder adquisitivo disminuye y los pagos fijos se vuelven más gravosos.",
+          "image_prompt": "A symbolic illustration of a person juggling bills and a broken heart, with background of rising price tags, editorial style.",
+          "chart": null
+        },
+        {
+          "text": "En conclusión, la prioridad es eliminar la deuda cara antes de la barata, pero siempre considerando penalizaciones y tu horizonte financiero. Las deudas productivas pueden ser útiles, pero nunca deben sobrepasar tu capacidad de pago. Mi opinión: revisa tu portafolio de deudas cada trimestre y ajusta según la evolución de los tipos.",
+          "image_prompt": "A calendar page with checkmarks on debt items, stylized in blue navy and coral, editorial illustration.",
+          "chart": null
+        },
+        {
+          "text": "Y tú, ¿qué estrategia usas para decidir qué deuda pagar primero? Cuéntamelo en los comentarios y suscríbete para más trucos financieros que no encontrarás en los titulares.",
+          "image_prompt": "A speech bubble with a question mark emerging from a stylized piggy bank, in editorial illustration style.",
+          "chart": null
+        }
+      ],
+      "created_at": "2026-12-06T14:14:40+00:00",
+      "source": "ai",
+      "video_path": null,
+      "thumb_path": null,
+      "youtube_id": null,
+      "publish_at": null
+    },
+    {
+      "id": "20261206-141547-short-c20f",
+      "status": "draft",
+      "format": "short",
+      "title": "El poder del interés compuesto después de diez años",
+      "thumbnail_text": "INTERÉS COMPUESTO REVELADO",
+      "description": "El interés compuesto es la magia de que tus ganancias generen a su vez nuevas ganancias. En los primeros años el efecto parece pequeño, pero al llegar a la década la curva se dispara, convirtiendo pequeños aportes en sumas considerables. Entender este mecanismo te ayuda a planificar ahorros, pensiones y cualquier objetivo financiero a medio‑largo plazo. [5]\n\nFuentes:\n- CaixaBank: https://news.google.com/rss/articles/CBMifEFVX3lxTE5qVzFtM0ptWlU1VkhwdnVfYy1UR3RQb2dMNHdKZlNfOFA2a05VRTM5MmRhRGpEMnE5R0NudmlGZ2VrVUl5R2tEWjhZTllNUkhtckJLZHNoTWtqemladlpVbEVrdXgyUXVBNlVvcVAxc3dSQlZzbFByVUh5M1c?oc=5\n\nEsto es contenido educativo, no asesoramiento financiero.",
+      "tags": [
+        "interés compuesto",
+        "finanzas personales",
+        "ahorro",
+        "inversión",
+        "educación financiera",
+        "bolsa",
+        "invertir",
+        "economía"
+      ],
+      "sources": [
+        {
+          "title": "CaixaBank",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qVzFtM0ptWlU1VkhwdnVfYy1UR3RQb2dMNHdKZlNfOFA2a05VRTM5MmRhRGpEMnE5R0NudmlGZ2VrVUl5R2tEWjhZTllNUkhtckJLZHNoTWtqemladlpVbEVrdXgyUXVBNlVvcVAxc3dSQlZzbFByVUh5M1c?oc=5"
+        }
+      ],
+      "scenes": [
+        {
+          "text": "¿Sabías que el interés compuesto es como una bola de nieve? Cada vez que rueda, recoge más nieve y crece más rápido, pero sólo después de varios giros.",
+          "image_prompt": "A stylized snowball rolling down a hill, gradually growing larger, with subtle financial symbols like tiny coins embedded in the snow, editorial illustration in navy blue and coral tones.",
+          "chart": null
+        },
+        {
+          "text": "En el primer año, el 5 por ciento de un ahorro de mil euros solo son cincuenta euros. Parece poco, pero esos cincuenta ya empiezan a generar intereses propios.",
+          "image_prompt": "A simple bar chart turning into a small stack of coins, each coin labeled with a year, painted with ink and watercolor style, soft pastel background.",
+          "chart": null
+        },
+        {
+          "text": "Al llegar al décimo año, ese mismo 5 por ciento se vuelve una verdadera máquina: los intereses acumulados hacen que el capital se duplique o más, sin que añadas nada extra.",
+          "image_prompt": "Two trees side by side, one small sapling and one mature oak, both made of financial icons like coins and percentages, illustrating growth over time.",
+          "chart": null
+        },
+        {
+          "text": "La clave está en la constancia y el tiempo. No basta con invertir una sola vez; el efecto se potencia si mantienes la aportación y dejas que el interés haga su trabajo.",
+          "image_prompt": "A calendar with recurring check marks on each month, each mark turning into a small growing plant, illustrating regular contributions, in a minimalist editorial illustration.",
+          "chart": null
+        },
+        {
+          "text": "Así que, si empiezas a los veinte, a los treinta ya tendrás una base sólida; si esperas hasta los cuarenta, el crecimiento será mucho más lento. El tiempo es tu mejor aliado.",
+          "image_prompt": "A race between a hare and a turtle, both carrying bags of coins, the turtle steadily moving forward while the hare hesitates, rendered in ink and watercolor.",
+          "chart": null
+        },
+        {
+          "text": "En resumen: el interés compuesto necesita paciencia, pero una vez que pasa la barrera de los diez años, el efecto es exponencial. Empieza hoy y deja que la bola de nieve ruede.",
+          "image_prompt": "A large snowball at the bottom of a hill, glowing with light, surrounded by tiny snowflakes shaped like currency symbols, symbolic and calm illustration.",
+          "chart": null
+        }
+      ],
+      "created_at": "2026-12-06T14:15:47+00:00",
+      "source": "ai",
+      "video_path": null,
+      "thumb_path": null,
+      "youtube_id": null,
+      "publish_at": null
+    },
+    {
+      "id": "20261206-141653-short-aea7",
+      "status": "draft",
+      "format": "short",
+      "title": "Fondo indexado vs activo: lo que nadie te cuenta",
+      "thumbnail_text": "INDEXADO VS ACTIVO",
+      "description": "Los fondos indexados y los de gestión activa parecen iguales, pero sus costes, transparencia y desempeño a largo plazo son totalmente diferentes. Descubre por qué la mayoría de los inversores pierden dinero sin darse cuenta y qué debes mirar antes de elegir.\n\nFuentes:\n- CaixaBank: https://news.google.com/rss/articles/CBMifEFVX3lxTE5qVzFtM0ptWlU1VkhwdnVfYy1UR3RQb2dMNHdKZlNfOFA2a05VRTM5MmRhRGpEMnE5R0NudmlGZ2VrVUl5R2tEWjhZTllNUkhtckJLZHNoTWtqemladlpVbEVrdXgyUXVBNlVvcVAxc3dSQlZzbFByVUh5M1c?oc=5\n- El Confidencial: https://news.google.com/rss/articles/CBMipwFBVV95cUxOVXZmWThFTjhlTlZaMVozaUVVUHFRYzdUVFlpUEliSEt4Z0VnTG5FVVliVzBtU0dTRW1WejlFWnBPY0JzNG51azdJVHF0NUpRLTQwZ3dTNFhuZlMwSDVlZ3RXajZsM1lIQnZ2Mm9nS0c2V09STnYtQTVlM3Y0TGoyWVBFOU5RMm9vOHRHZi0zTUdqTkxXbjF0RHczQVRzdmxNT0xyNTd6aw?oc=5\n\nEsto es contenido educativo, no asesoramiento financiero.",
+      "tags": [
+        "fondos",
+        "inversión",
+        "indexado",
+        "activo",
+        "finanzas personales",
+        "educación financiera",
+        "bolsa",
+        "invertir",
+        "economía"
+      ],
+      "sources": [
+        {
+          "title": "CaixaBank",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qVzFtM0ptWlU1VkhwdnVfYy1UR3RQb2dMNHdKZlNfOFA2a05VRTM5MmRhRGpEMnE5R0NudmlGZ2VrVUl5R2tEWjhZTllNUkhtckJLZHNoTWtqemladlpVbEVrdXgyUXVBNlVvcVAxc3dSQlZzbFByVUh5M1c?oc=5"
+        },
+        {
+          "title": "El Confidencial",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVXZmWThFTjhlTlZaMVozaUVVUHFRYzdUVFlpUEliSEt4Z0VnTG5FVVliVzBtU0dTRW1WejlFWnBPY0JzNG51azdJVHF0NUpRLTQwZ3dTNFhuZlMwSDVlZ3RXajZsM1lIQnZ2Mm9nS0c2V09STnYtQTVlM3Y0TGoyWVBFOU5RMm9vOHRHZi0zTUdqTkxXbjF0RHczQVRzdmxNT0xyNTd6aw?oc=5"
+        }
+      ],
+      "scenes": [
+        {
+          "text": "¿Sabías que el 80 por ciento de los fondos activos no superan al índice después de cinco años? Ese es el gancho que muchos olvidan.",
+          "image_prompt": "A stylized bar chart showing a large red bar labeled 'active funds' underperforming a green bar labeled 'index', with a surprised cartoon investor.",
+          "chart": null
+        },
+        {
+          "text": "Los fondos indexados replican un índice al 0,1 por ciento de comisión, mientras que los activos cobran hasta un 2 por ciento y añaden costes ocultos.",
+          "image_prompt": "Two side‑by‑side price tags: one tiny '0.1 %' and one big '2 %' over a generic fund document, with a magnifying glass highlighting hidden fees.",
+          "chart": null
+        },
+        {
+          "text": "Además, la transparencia es clave: con un índice sabes exactamente qué compras, pero en la gestión activa la cartera puede cambiar cada día sin que lo veas.",
+          "image_prompt": "A clear glass jar labeled 'Index' next to a foggy, opaque jar labeled 'Active', both on a kitchen counter.",
+          "chart": null
+        },
+        {
+          "text": "El punto de inflexión es el horizonte: a diez años, la diferencia de rentabilidad suele ser de varios puntos porcentuales a favor del indexado.",
+          "image_prompt": "A timeline stretching ten years with a green upward arrow for index funds and a shorter red arrow for active funds.",
+          "chart": null
+        },
+        {
+          "text": "En resumen, si buscas bajo coste, claridad y mejor probabilidad de superar al mercado, el fondo indexado es la opción que casi nadie te menciona.",
+          "image_prompt": "A simple road sign: left arrow 'Indexado' with a low fee sign, right arrow 'Activo' with a high fee sign, both under a sunny sky.",
+          "chart": null
+        }
+      ],
+      "created_at": "2026-12-06T14:16:53+00:00",
+      "source": "ai",
+      "video_path": null,
+      "thumb_path": null,
+      "youtube_id": null,
+      "publish_at": null
     }
   ]
 }
