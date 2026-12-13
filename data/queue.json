@@ -1852,6 +1852,212 @@
       "thumb_path": null,
       "youtube_id": null,
       "publish_at": null
+    },
+    {
+      "id": "20261213-194557-long-d0da",
+      "status": "draft",
+      "format": "long",
+      "title": "¿Cuánto te está robando la cuenta corriente?",
+      "thumbnail_text": "DINERO PARADO, PÉRDIDA SEGURA",
+      "description": "Dejar el dinero en la cuenta corriente parece seguro, pero la inflación y los bajos tipos hacen que pierdas poder adquisitivo sin siquiera darte cuenta. En este vídeo desglosamos cuánto se erosiona tu saldo en un año y qué alternativas pueden frenar esa pérdida. Además, analizamos el contexto actual de los mercados y por qué la rentabilidad real sigue siendo un reto para los ahorradores.\n\nDescubre con ejemplos claros cómo calcular la pérdida real, qué papel juegan los tipos de interés y la inflación, y cuál es la mejor estrategia para proteger tu capital a medio plazo.\n\nFuentes:\n- El Economista: https://news.google.com/rss/articles/CBMiVkFVX3lxTE11X2JobFBySnhhc3piNjlYaXpTRnJCUGdXa0xvZ05rbXhpQXBKTkgwNFpqMFI2QXRGTGYzNWk1Q2d0TUxVZUZDZ2VkN2RRMXdTZEZFamtB?oc=5\n- El Confidencial: https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ09SZFFfSjIwNm9UbkExcXJCcVdZYmZsOEF4eGRYS00wYWxFcHA5RF8xTjFHc2dpOVdteTdpMXdSaXZNVU9aZk84ZURrSkVDbGJmRDk1QnVZQ1JoRWt0MVdXVjc3c1lFMnROTVBSMkhvQ0dQTi1KSFF5LWhEMTdHa0MzYTdLWnJCalNVTHBoV0dkUUZQaVE?oc=5\n\nEsto es contenido educativo, no asesoramiento financiero.",
+      "tags": [
+        "inflación",
+        "ahorro",
+        "finanzas personales",
+        "educación financiera",
+        "bolsa",
+        "invertir",
+        "economía"
+      ],
+      "sources": [
+        {
+          "title": "El Economista",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11X2JobFBySnhhc3piNjlYaXpTRnJCUGdXa0xvZ05rbXhpQXBKTkgwNFpqMFI2QXRGTGYzNWk1Q2d0TUxVZUZDZ2VkN2RRMXdTZEZFamtB?oc=5"
+        },
+        {
+          "title": "El Confidencial",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ09SZFFfSjIwNm9UbkExcXJCcVdZYmZsOEF4eGRYS00wYWxFcHA5RF8xTjFHc2dpOVdteTdpMXdSaXZNVU9aZk84ZURrSkVDbGJmRDk1QnVZQ1JoRWt0MVdXVjc3c1lFMnROTVBSMkhvQ0dQTi1KSFF5LWhEMTdHa0MzYTdLWnJCalNVTHBoV0dkUUZQaVE?oc=5"
+        }
+      ],
+      "scenes": [
+        {
+          "text": "¿Sabías que cada euro que dejas en la cuenta corriente pierde poder de compra como si te lo estuvieran robando en silencio? Esa es la realidad que pocos miran cuando ven su saldo y piensan que está a salvo.",
+          "image_prompt": "A close-up of a piggy bank with a tiny thief silhouette slipping coins away, muted colors, editorial illustration.",
+          "chart": null
+        },
+        {
+          "text": "El problema no es la falta de dinero, sino la combinación de una inflación media del tres por ciento y tipos de interés nominales que rondan el cero, como los que tiene la mayoría de cuentas corrientes en Europa. Cuando el precio de la cesta básica sube, tu saldo se queda atrás.",
+          "image_prompt": "A simple scale showing rising price tags on one side and a static pile of cash on the other, minimalist ink illustration.",
+          "chart": null
+        },
+        {
+          "text": "Imagina que tienes diez mil euros en la cuenta. Con una inflación del tres por ciento, al cabo de un año esos diez mil compran lo que antes costaba nueve mil setecientos euros. En términos reales, habrías perdido doscientos euros sin mover un centavo.",
+          "image_prompt": "A calendar flipping pages with euros fading in color, watercolor style.",
+          "chart": null
+        },
+        {
+          "text": "Ahora, supongamos que el banco te paga un tipo de interés nominal de cero punto cinco por ciento. Ese interés apenas cubre una fracción de la inflación, dejando una pérdida neta de dos punto cinco por ciento anual. En números, son doscientos cincuenta euros menos de poder de compra.",
+          "image_prompt": "A bar chart with two bars: one labeled 'inflación 3%' taller than another 'interés 0.5%', hand-drawn style.",
+          "chart": null
+        },
+        {
+          "text": "Para ponerlo en perspectiva, el S and P quinientos cerró a siete mil sesenta y seis punto diecisiete, mientras que la inflación en EE.UU. ronda el dos punto ocho por ciento. Eso significa que incluso los grandes índices pierden poder real, y la cuenta corriente se queda peor.",
+          "image_prompt": "A line graph overlaying S&P 500 trajectory with an inflation line, editorial illustration.",
+          "chart": null
+        },
+        {
+          "text": "Veamos un gráfico que muestra la evolución del S and P quinientos en los últimos cinco años comparada con la inflación acumulada. Observa cómo, pese a subir en puntos, el rendimiento real se reduce cuando restas la subida de precios.",
+          "image_prompt": "A clean line chart with two lines, one for S&P 500 and one for inflation, blue and orange tones.",
+          "chart": {
+            "ticker": "^spx",
+            "label": "S&P 500 · últimos 5 años",
+            "caption": "Rendimiento nominal vs inflación",
+            "days": 1825
+          }
+        },
+        {
+          "text": "Entonces, ¿qué puedes hacer? La primera opción es buscar cuentas de ahorro con tipos reales positivos, aunque sean modestos. Otra alternativa son fondos de inversión de renta fija o ETFs que siguen la inflación, como los vinculados al índice de precios al consumidor.",
+          "image_prompt": "Illustration of a toolbox labeled 'opciones de ahorro' with tools like a shield, a leaf, and a graph.",
+          "chart": null
+        },
+        {
+          "text": "Sin embargo, cada alternativa tiene riesgos. Los fondos de renta fija pueden perder valor si suben los tipos de interés, y los ETFs vinculados a la inflación pueden no seguir exactamente el índice. Además, la liquidez puede ser menor que la cuenta corriente.",
+          "image_prompt": "A balance scale weighing risk and reward, stylized with icons of a clock and a storm cloud.",
+          "chart": null
+        },
+        {
+          "text": "En mi opinión, dejar el dinero en la cuenta corriente es como guardar el coche en el garage sin gasolina: parece seguro, pero no te lleva a ninguna parte. Busca al menos un rendimiento que supere la inflación, aunque sea ligeramente, para que tu capital no se consuma.",
+          "image_prompt": "A car in a garage with an empty fuel gauge, cartoonish yet subtle.",
+          "chart": null
+        },
+        {
+          "text": "¿Y tú, ya sabes cuánto está perdiendo tu dinero en la cuenta corriente? Cuéntanos en los comentarios y comparte si alguna estrategia te ha funcionado mejor.",
+          "image_prompt": "A speech bubble with a question mark above a simple bank building, minimalist illustration.",
+          "chart": null
+        }
+      ],
+      "created_at": "2026-12-13T19:45:57+00:00",
+      "source": "ai",
+      "video_path": null,
+      "thumb_path": null,
+      "youtube_id": null,
+      "publish_at": null
+    },
+    {
+      "id": "20261213-194704-short-9f15",
+      "status": "draft",
+      "format": "short",
+      "title": "¿Ahorrar o invertir? Descubre cuándo cambia la jugada",
+      "thumbnail_text": "AHORRAR VS INVERTIR",
+      "description": "Muchos confunden ahorrar con invertir, pero son dos estrategias con objetivos y riesgos diferentes. Te explico cuándo conviene mantener el dinero bajo colchón y cuándo es mejor ponerlo a trabajar, con ejemplos cotidianos y la influencia de los tipos de interés actuales. Así podrás decidir el momento exacto para pasar de la hucha a la bolsa sin caer en trampas.\n\nFuentes:\n- 20 Minutos: https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR2tCM2dMRGhaWGFBbXl0R0JqVlprRjNUbXRBZmh5eS1wdThic3NqQVFlQmJzeDFmblRjSUJ2eWdjNUxmMThNUmRkcHdkYmdiQzVQdWV6U0p4V0pHeDhicGNxSHRQTFkxbkdBWW8xbmM5ZEtPYmMyVF9oRURiMzZ4LXVEUnpJX1dacml3RnF3bHZrZGFtN21iSmFSeFMyeHg5T0RSRUhqRldBMDQ4WkFhWXBpQ0VHdHJVajJvNXYzNktNd0dRSUpWMkZoMjhJNll5aENtSzFnemhuX2ZEU2RVOUluZG5JN3I3Q3lsSg?oc=5\n\nEsto es contenido educativo, no asesoramiento financiero.",
+      "tags": [
+        "ahorro",
+        "inversión",
+        "finanzas personales",
+        "educación financiera",
+        "bolsa",
+        "invertir",
+        "economía"
+      ],
+      "sources": [
+        {
+          "title": "20 Minutos",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR2tCM2dMRGhaWGFBbXl0R0JqVlprRjNUbXRBZmh5eS1wdThic3NqQVFlQmJzeDFmblRjSUJ2eWdjNUxmMThNUmRkcHdkYmdiQzVQdWV6U0p4V0pHeDhicGNxSHRQTFkxbkdBWW8xbmM5ZEtPYmMyVF9oRURiMzZ4LXVEUnpJX1dacml3RnF3bHZrZGFtN21iSmFSeFMyeHg5T0RSRUhqRldBMDQ4WkFhWXBpQ0VHdHJVajJvNXYzNktNd0dRSUpWMkZoMjhJNll5aENtSzFnemhuX2ZEU2RVOUluZG5JN3I3Q3lsSg?oc=5"
+        }
+      ],
+      "scenes": [
+        {
+          "text": "¿Sabías que ahorrar e invertir no son sinónimos? En los primeros segundos te cuento la diferencia esencial entre guardar dinero y hacerlo crecer.",
+          "image_prompt": "A simple illustration of a piggy bank beside a growing plant, both on a neutral background, with subtle financial symbols.",
+          "chart": null
+        },
+        {
+          "text": "Ahorrar es guardar dinero para emergencias o metas a corto plazo; el objetivo es la seguridad, no la rentabilidad, y suele estar en cuentas de alta liquidez.",
+          "image_prompt": "A safe vault icon with cash inside, surrounded by a calm blue aura, representing security and low risk.",
+          "chart": null
+        },
+        {
+          "text": "Invertir, en cambio, busca generar rendimientos a medio o largo plazo, aceptando volatilidad; se hace en acciones, bonos o fondos, donde el tipo de interés influye mucho.",
+          "image_prompt": "A graph line climbing upward beside icons of stocks, bonds, and a rising interest rate arrow, in an editorial style.",
+          "chart": null
+        },
+        {
+          "text": "Con los tipos de interés del BCE rondando el dos coma setenta y cinco por ciento, el coste de oportunidad de dejar el dinero bajo el colchón es alto.",
+          "image_prompt": "A European Central Bank building with a prominent percentage sign 2.75%, and a thought bubble showing missed growth opportunities.",
+          "chart": null
+        },
+        {
+          "text": "La regla de oro: si necesitas el dinero en menos de un año, ahorra; si puedes esperar cinco años o más, considera invertir para superar la inflación.",
+          "image_prompt": "A timeline split into short-term and long-term sections, with a piggy bank on the short side and a rising stock chart on the long side.",
+          "chart": null
+        }
+      ],
+      "created_at": "2026-12-13T19:47:04+00:00",
+      "source": "ai",
+      "video_path": null,
+      "thumb_path": null,
+      "youtube_id": null,
+      "publish_at": null
+    },
+    {
+      "id": "20261213-194811-short-a31c",
+      "status": "draft",
+      "format": "short",
+      "title": "Antes de comprar un ETF, revisa estos tres números",
+      "thumbnail_text": "ETFS: TER, RÉPLICA, TAMAÑO",
+      "description": "Los ETFs parecen una solución fácil, pero tres factores pueden marcar la diferencia entre ganar o perder dinero a largo plazo: el TER, el método de réplica y el tamaño del fondo. Un TER bajo reduce el coste anual, la réplica física evita desviaciones de seguimiento y un fondo con suficiente activo bajo reduce el riesgo de liquidez. Ignorar cualquiera de ellos puede convertir una inversión pasiva en una sorpresa desagradable. [1,5]\n\nFuentes:\n- 20 Minutos: https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR2tCM2dMRGhaWGFBbXl0R0JqVlprRjNUbXRBZmh5eS1wdThic3NqQVFlQmJzeDFmblRjSUJ2eWdjNUxmMThNUmRkcHdkYmdiQzVQdWV6U0p4V0pHeDhicGNxSHRQTFkxbkdBWW8xbmM5ZEtPYmMyVF9oRURiMzZ4LXVEUnpJX1dacml3RnF3bHZrZGFtN21iSmFSeFMyeHg5T0RSRUhqRldBMDQ4WkFhWXBpQ0VHdHJVajJvNXYzNktNd0dRSUpWMkZoMjhJNll5aENtSzFnemhuX2ZEU2RVOUluZG5JN3I3Q3lsSg?oc=5\n- Expansión: https://news.google.com/rss/articles/CBMingFBVV95cUxPd0RYa2NTdGh3bEUyTUx2V3A1a01qZEZDa25pLU1ia3B0Y3VCN2VMQ1FCTDI1dnNxZExFVmZJalRkanFoaW84RDZSa0ZVMGhDMkRjQVh1eTBHaXZwV3Q4MjZ2clhERUg1NWMyZkZ0ekgtUkhVUzVWdDlnODVrMjk4dV9iWFZxdFNrSWNHdHJuNlcxUnJza2Y2bjV4YWRDUdIBngFBVV95cUxOcXpYSG5ITWIyYXFvQmtwemRGWUp1RTFLWkRCbjc3eXM2RXhUT2ZjOUV6bF9uaTBlZTZPV0FBZU50QUVYcHU2NmIyOURUTmFGeWJqZUcyUEhLV3RFcG9zTjBJQVl5a3BYS0ctNl9BcDNqTmxlenI5eG01V3NuY0NHTmtad2c3Q3NJanN3THkzWlRwZ2JYbEY2aGVORGttQQ?oc=5\n\nEsto es contenido educativo, no asesoramiento financiero.",
+      "tags": [
+        "ETF",
+        "inversión",
+        "finanzas personales",
+        "educación financiera",
+        "bolsa",
+        "invertir",
+        "economía"
+      ],
+      "sources": [
+        {
+          "title": "20 Minutos",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR2tCM2dMRGhaWGFBbXl0R0JqVlprRjNUbXRBZmh5eS1wdThic3NqQVFlQmJzeDFmblRjSUJ2eWdjNUxmMThNUmRkcHdkYmdiQzVQdWV6U0p4V0pHeDhicGNxSHRQTFkxbkdBWW8xbmM5ZEtPYmMyVF9oRURiMzZ4LXVEUnpJX1dacml3RnF3bHZrZGFtN21iSmFSeFMyeHg5T0RSRUhqRldBMDQ4WkFhWXBpQ0VHdHJVajJvNXYzNktNd0dRSUpWMkZoMjhJNll5aENtSzFnemhuX2ZEU2RVOUluZG5JN3I3Q3lsSg?oc=5"
+        },
+        {
+          "title": "Expansión",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd0RYa2NTdGh3bEUyTUx2V3A1a01qZEZDa25pLU1ia3B0Y3VCN2VMQ1FCTDI1dnNxZExFVmZJalRkanFoaW84RDZSa0ZVMGhDMkRjQVh1eTBHaXZwV3Q4MjZ2clhERUg1NWMyZkZ0ekgtUkhVUzVWdDlnODVrMjk4dV9iWFZxdFNrSWNHdHJuNlcxUnJza2Y2bjV4YWRDUdIBngFBVV95cUxOcXpYSG5ITWIyYXFvQmtwemRGWUp1RTFLWkRCbjc3eXM2RXhUT2ZjOUV6bF9uaTBlZTZPV0FBZU50QUVYcHU2NmIyOURUTmFGeWJqZUcyUEhLV3RFcG9zTjBJQVl5a3BYS0ctNl9BcDNqTmxlenI5eG01V3NuY0NHTmtad2c3Q3NJanN3THkzWlRwZ2JYbEY2aGVORGttQQ?oc=5"
+        }
+      ],
+      "scenes": [
+        {
+          "text": "¿Crees que un ETF es sólo comprar un fondo barato? En los primeros tres segundos te revelo el truco que la mayoría pasa por alto: el coste oculto.",
+          "image_prompt": "A simple illustration of a magnifying glass revealing hidden fees inside a colorful ETF box, pastel colors, minimalist style",
+          "chart": null
+        },
+        {
+          "text": "El TER, o ratio de gastos totales, es lo que pagas cada año. Un punto porcentual menos puede significar cientos de euros extra al cabo de diez años.",
+          "image_prompt": "A bar chart made of stacked coins showing the difference between 0.2% and 0.5% TER over ten years, hand‑drawn style",
+          "chart": null
+        },
+        {
+          "text": "La réplica puede ser física o sintética. La física compra los activos reales y sigue al índice al pie de la letra; la sintética usa derivados y puede desviarse.",
+          "image_prompt": "Two side‑by‑side scales: one holding actual stocks, the other holding a contract, balanced, ink illustration",
+          "chart": null
+        },
+        {
+          "text": "El tamaño del fondo importa. Un ETF pequeño puede sufrir problemas de liquidez y spreads amplios, encareciendo la compra y venta.",
+          "image_prompt": "A small fish struggling in a net while a big fish swims freely, watercolor style",
+          "chart": null
+        },
+        {
+          "text": "Así que antes de pulsar 'comprar', compara TER, tipo de réplica y activos bajo gestión. Esa simple checklist te protege de sorpresas costosas.",
+          "image_prompt": "A checklist on a clipboard with TER, réplica, tamaño ticked, bright colors, editorial illustration",
+          "chart": null
+        }
+      ],
+      "created_at": "2026-12-13T19:48:11+00:00",
+      "source": "ai",
+      "video_path": null,
+      "thumb_path": null,
+      "youtube_id": null,
+      "publish_at": null
     }
   ]
 }
